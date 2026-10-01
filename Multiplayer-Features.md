@@ -23,12 +23,15 @@ This plugin has a diamond-backed currency used to facilitate trade between playe
 The server owner may prevent players from depositing their diamonds if they wish.  This may be set in the plugin config file.
 
 ## Teams
-Players may organize themselves into teams.  The team creator can choose the name and color of the team, invite and kick whoever they like, enable or disable PvP across the team, or delete the team if they are the only player in it.  Join and manage teams by using the /team command.
+Players may organize themselves into teams.  The team creator can choose the name and color of the team, invite and kick whoever they like, enable or disable PvP across the team, or delete the team if they are the only player in it.  Join and manage teams by using the [/team command](https://github.com/YellowStoneTorch/SMP_Expansion/wiki/Commands).
 
 The server owner may prevent teams from being created if they wish.  This may be set in the plugin config file.
 
+> [!NOTE]
+> Disabling teams in the config does not delete any existing teams.  To delete these, stop the server, navigate to the plugin's folder (plugins/SMP_Expansion) and delete the "player_teams" folder, then start the server again.
+
 ## Claims
-Players may protect chunks by claiming them.  As of now, only chunks in worlds that are of an Overworld type may be claimed.  Add and manage claims by using the /claim command.  Two different types of claims are available to be used:
+Players may protect chunks by claiming them.  As of now, only chunks in worlds that are of an Overworld type may be claimed.  Add and manage claims by using the [/claim command](https://github.com/YellowStoneTorch/SMP_Expansion/wiki/Commands).  Two different types of claims are available to be used:
 
 * Outposts may be placed anywhere, but are expensive to purchase ($1000).  They are customized by choosing a name, color, and permissions.  Players start with 1 and can have a maximum of 21.
 * Claims must be connected to an outpost and be placed adjacent to it or another claim connected to it, but they are cheaper ($100).  Players start with 24.
@@ -39,6 +42,11 @@ For each outpost, permissions may be set on whether everyone is allowed to do so
 * Use Switches: Whether players are allowed to modify blocks by right-clicking on them, such as levers and doors.
 * Open Containers: Whether players are allowed to interact with blocks and entities in a way that could result in loss of items, such as opening chests or trying to grab a book from a lectern
 * Edit World: Whether players are allowed to place or break blocks and whether they are allowed to harm passive mobs.  This does not prevent players from fighting hostile mobs or other players, or prevent indirect damage against passive mobs.
+
+The server owner may prevent new chunk claims if they wish.  This may be set in the plugin config file.
+
+> [!NOTE]
+> Disabling claims in the config does not delete any existing claims.  To delete these, stop the server, navigate to the plugin's folder (plugins/SMP_Expansion) and delete the "player_claims" folder, then start the server again.
 
 ## Keep Inventory
 Players may choose to enable Keep Inventory for themselves, so they keep their items when they die.  Players can even toggle which parts of their inventory should be preserved.  Note that setting the Minecraft gamerule Keep Inventory to true will override these settings.
