@@ -10,7 +10,7 @@ The enchanting table has been reworked so that enchantments are applied individu
 
 Upon first opening the enchanting table and inserting an enchantable item into the leftmost slot, a list of enchantments will appear to the right as enchanted books.  Common enchantments (yellow title) will be immediately available to apply at level 1.  Rare enchantments (light blue title) start locked, while Epic enchantments (purple title) cannot be applied via an enchanting table.
 
-To unlock Rare enchantments as well as higher enchantment levels, e XP must be earned.  This is specific to each enchantment and player and is obtained by removing Common and Rare enchantments on a grindstone.  Note that enchantment XP is not awarded for Epic enchantments.
+To unlock Rare enchantments as well as higher enchantment levels, enchantment XP must be earned.  This is specific to each enchantment and player and is obtained by removing Common and Rare enchantments on a grindstone.  Note that enchantment XP is not awarded for Epic enchantments.
 * The amount of XP earned is equal to the level of the enchantment.
 * For Common enchantments, 2 XP is required to unlock level 2, and the threshold doubles for each additional level for a maximum of 16 XP to unlock level 5.
 * For Rare enchantments, 2 XP is required to unlock the enchantment.  4 XP is required to unlock level 2, and the threshold doubles for each additional level for a maximum of 16 XP to unlock level 4.
