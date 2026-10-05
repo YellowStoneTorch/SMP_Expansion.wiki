@@ -273,7 +273,7 @@ Number of types: 16
 |Villager Type and Level|Ingredient 1|Ingredient 2|Result|
 |-|-|-|-|
 |Novice|10x Clay Ball||1x Emerald|
-|Novice 1-8|1xEmerald||10x Brick|
+|Novice 1-8|1x Emerald||10x Brick|
 |Novice 9-12|1x Emerald||4x Sand|
 |Novice 13-16|1x Emerald||4x Red Sand|
 |Apprentice|20x Stone||1x Emerald|
